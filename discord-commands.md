@@ -10,7 +10,7 @@ Rob keeps Discord commands user-facing and narrow.
 - `/leaderboard`
 - `/report`
 
-## Domme Commands
+## Dom/me Commands
 
 - `/add`
 
